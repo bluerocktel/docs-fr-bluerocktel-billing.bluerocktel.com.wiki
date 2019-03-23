@@ -36,9 +36,9 @@ ou, si vous voulez indiquer le jour et l'heure :
 
 ### Modèle "Client" (customer)
 
-* brand : marque dont dépend votre client, si vous avez configuré plusieurs marques dans BlueRockTEL (branding)
-* name : raison sociale du client
-* customerAccount : compte client, par défaut de type "CL001"
+* **brand** : marque dont dépend votre client, si vous avez configuré plusieurs marques dans BlueRockTEL (branding)
+* **name** : raison sociale du client
+* **customerAccount** : compte client, par défaut de type "CL001"
 * accountsReference : compte client en comptabilité, si différente
 * registrationNumber : numéro d'identification de l'entreprise, SIRET en France
 * taxRegistrationNumber : numéro de TVA intracommunautaire
@@ -80,6 +80,27 @@ ou, si vous voulez indiquer le jour et l'heure :
 * deliveryDate : date de livraison
 
 ### Modèle "Organisation" (organisation)
-      
- 
+
+* name : raison sociale
+* registrationNumber : numéro d'identification de votre entreprise, SIRET en France
+* taxRegistrationNumber : numéro de TVA intracommunautaire
+* mainContactFirstName : prénom du contact principal
+* mainContactLastName : nom du contact principal
+* accountantFirstName : prénom du comptable
+* accountantLastName : nom du comptable
+* organisationType : type d'organisation
+* currency : devise principale
+* capital : capital de l'entreprise
+* activityCode : code activité
+* iban : votre IBAN
+* bic : votre BIC
+* ics : votre identifiant de créancier SEPA
+* mainAddressLine1 : première ligne de votre adresse postale
+* mainAddressLine2 : seconde ligne d'adresse
+* mainAddressPostalCode : code postal
+* mainAddressCity : ville
+* mainAddressCountry : pays
+* website : site web
+* phone : téléphone principal de l'entreprise
+* fax : fax
 
