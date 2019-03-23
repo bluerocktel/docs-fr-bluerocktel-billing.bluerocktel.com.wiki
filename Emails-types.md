@@ -8,3 +8,15 @@ Pour personnaliser vos emails types, vous pouvez utiliser des variables provenan
 Pour appeler une variable d'un modèle, la syntaxe à utiliser est de type:
 
 > {{ $model->variable }}
+
+Par exemple, pour appeler la variable 'site' du modèle 'customerFile', vous écrirez dans votre email type :  
+
+> {{ $customerFile->site }}
+
+Vous pourrez formater les dates de la façon qui vous convient le mieux, par exemple :
+
+> Nous vous confirmons votre date de portabilité le {{ $customerFileSetup->portabilityDate->format('d/m/Y') }}
+
+ou, si vous voulez indiquer le jour et l'heure :
+
+> Nous vous confirmons votre date de portabilité le {{ $customerFileSetup->portabilityDate->format('d/m/Y') }} à {{ $customerFileSetup->portabilityDate->format('H:i') }}
