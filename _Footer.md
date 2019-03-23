@@ -1,0 +1,1 @@
+[BlueRockTEL](https://fr.bluerocktel.com/) a pour vocation d'apporter aux opérateurs Telecom, aux revendeurs de services xDSL et de téléphonie, ainsi qu'aux fournisseurs de solutions Cloud, une solution complète de gestion de leur activité : fonctions CRM, prospection, facturation, support.
