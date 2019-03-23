@@ -1,0 +1,3 @@
+Dans vos modèles types, vous pouvez utiliser des variables des modèles suivi d'installation (customerFileSetup), dossier de facturation (customerFile) et client (customer).
+
+Les emails types de [BlueRockTEL](https://fr.bluerocktel.com) sont des modèles d'emails que vous pouvez appeler depuis vos installations types. Un cas courant : le fait de renseigner la date de portabilité du dossier envoie automatiquement un email d'information au client.
