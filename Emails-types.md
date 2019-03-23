@@ -8,7 +8,7 @@ Vous pourrez accéder aux emails types depuis le menu "Configuration / Emails ty
 
 Outre le texte de l'email type, vous devrez configurer les destinataires, à la fois dans votre entreprise et dans l'entreprise cliente. Dans votre entreprise, il peut s'agir du technicien, du commercial ou de l'ADV en charge du dossier, mais également du manager de facturation ou du manager technique. Dans l'entreprise cliente, il peut s'agir des destinataires des factures, des contacts techniques ou des signataires du contrat.
 
-![Emails types BlueRockTEL : détail](http://assets.bluerocktel.net/images/emailTemplates-edit-fr.png)
+![Emails types BlueRockTEL : détail](http://assets.bluerocktel.net/images/emailTemplates-edit2-fr.png)
 
 Pour personnaliser vos emails types, vous pouvez insérer des variables provenant des modèles :   
 * Client (customer)
