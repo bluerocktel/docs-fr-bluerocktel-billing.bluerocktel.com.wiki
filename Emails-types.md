@@ -4,9 +4,11 @@ Les emails types de [BlueRockTEL](https://fr.bluerocktel.com) sont des modèles 
 
 Vous pourrez accéder aux emails types depuis le menu "Configuration / Emails types". Depuis l'index, vous pouvez créer un nouvel email type, éditer ou supprimer un modèle existant. Il est également possible de dupliquer un email type, ce qui permet de gagner du temps de configuration.
 
+![Emails types BlueRockTEL : vue de l'index](http://assets.bluerocktel.net/images/emailTemplates-index-fr.png)
 
 Outre le texte de l'email type, vous devrez configurer les destinataires, à la fois dans votre entreprise et dans l'entreprise cliente. Dans votre entreprise, il peut s'agir du technicien, du commercial ou de l'ADV en charge du dossier, mais également du manager de facturation ou du manager technique. Dans l'entreprise cliente, il peut s'agir des destinataires des factures, des contacts techniques ou des signataires du contrat.
 
+![Emails types BlueRockTEL : détail](http://assets.bluerocktel.net/images/emailTemplates-edit-fr.png)
 
 Pour personnaliser vos emails types, vous pouvez insérer des variables provenant des modèles :   
 * Client (customer)
