@@ -2,3 +2,5 @@ Les bundles de BlueRockTEL vous permettent d'associer plusieurs articles qui son
 
 Vous pourrez accéder aux bundles depuis le menu Articles / Bundles.
 
+![Bundles BlueRockTEL : accès depuis le menu](http://assets.bluerocktel.net/images/bundles-menu-fr.png)
+
