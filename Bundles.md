@@ -12,7 +12,7 @@ Le détail du bundle vous donne en un clin d'oeil la valeur des éléments de fa
 
 ![Bundles BlueRockTEL : index](http://assets.bluerocktel.net/images/bundles-show-fr.png)
 
-Lorsque vous ajoutez ou éditez un élément, vous pouvez 
+Lorsque vous ajoutez ou éditez un élément, vous pouvez préciser un prix de vente différent du prix catalogue si nécessaire, ainsi qu'une durée d'engagement, qui est donc celle de l'article lorsqu'il est vendu dans ce bundle.
 
 ![Bundles BlueRockTEL : index](http://assets.bluerocktel.net/images/bundles-detail-fr.png)
 
