@@ -34,8 +34,7 @@ Mais également, chaque collaborateur trouvera ce qu'il a à faire par rapport �
 
 Enfin, une vue globale sur l'ensemble des installations en cours est plutôt destinée au manager, elle lui permet d'entrevoir de façon synthétique tout ce qui est en cours et le niveau d'avancement. Pour chaque process en cours, il peut facilement voir quelle est la prochaine action et qui en est le responsable :
 
-![Installations types : la vue pour le manager](http://assets.bluerocktel.net/images/
-process-fr-vue-manager.png)
+![Installations types : la vue pour le manager](http://assets.bluerocktel.net/images/process-fr-vue-manager.png)
 
 
 
