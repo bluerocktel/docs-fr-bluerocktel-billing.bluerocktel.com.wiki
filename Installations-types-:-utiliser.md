@@ -1,6 +1,6 @@
 ## L'installation type : un "template" pour l'installation des services chez le client
 
-Pour mémoire, avant de constituer le support de la facturation ponctuelle et récurrente de votre client, le dossier-client BlueRockTEL permet, en amont, d'éditer le devis et/ou le contrat correspondant aux prestations vendues, et ce qu'il s'agisse d'un prospect ou d'un client. C'est ainsi tout autant **un gain de temps** qu'une façon d'**éviter les erreurs de saisie** (ou de re-saisie, entre différents services, le cas échéant).
+Pour mémoire, avant de constituer le support de la facturation ponctuelle et récurrente d'un ensemble de services à un client, le dossier-client BlueRockTEL permet, en amont, d'éditer le devis et/ou le contrat correspondant aux prestations vendues, et ce qu'il s'agisse d'un prospect ou d'un client. Cela représente à la fois un **un gain de temps** et une façon d'**éviter les erreurs de saisie** (ou de re-saisie, entre différents services, le cas échéant).
 
 Mais le dossier est également **le support du process d'installation chez le client**, qui contient **toutes les étapes** à mener à bien avant de passer le client en facturation, avec **leurs acteurs respectifs** et **leur chronologie**. Ceci bien utilisé, c'est la garantie de **ne rien oublier lors de l'installation**, de **fluidifier les process** au sein de votre entreprise et d'**augmenter la satisfaction du client**.
 
