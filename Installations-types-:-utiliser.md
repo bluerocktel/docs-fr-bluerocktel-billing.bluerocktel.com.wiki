@@ -18,15 +18,15 @@ Vous pouvez utiliser soit une installation type fournie par défaut dans votre i
 
 Lorsqu'on appelle une installation type, toutes les actions qu'elle contient sont créées au niveau du dossier client, et ce pour les acteurs concernés. Par exemple, une action attribuée au commercial au niveau de l'installation type sera attribuée au commercial du dossier ; de même pour l'ADV ou le technicien. 
 
-Pour respecter la chronologie entre les actions, certaines d'entre elles sont "déclenchées" par une autre action, ou par une phase de l'installation type : ceci permet également d'éviter que vos collaborateurs se retrouvent avec une liste d'actions interminable ; au contraire, l'action n'est "disponible" dans sa liste d'action qu'au moment opportun.
+Pour respecter la chronologie entre les actions, certaines d'entre elles sont "déclenchées" par une autre action, ou par une phase de l'installation type : ceci permet également d'éviter que vos collaborateurs se retrouvent avec une liste d'actions interminable ; au contraire, l'action n'est "disponible" dans sa liste d'actions qu'au moment opportun.
 
-BlueRockTEL vous donne plusieurs façons d'accéder à une installation et à ses actions...
+Mais [BlueRockTEL](https://fr.bluerocktel.com/) vous donne plusieurs façons d'accéder à une installation et à ses actions...
 
 Dès lors qu'une installation en cours est attachée au dossier-client, une roue crantée apparaît en regard de celui-ci :
 
 ![Installations types : choisir une installation type](http://assets.bluerocktel.net/images/process-fr-dossier-avec-installation.png)
 
-En cliquant sur la roue, vous accéderez à une vue d'ensemble de l'installation, de ses phases et de ses actions. Les actions qui n'ont pas encore de date indiquée sont celles qui ne sont pas encore disponibles. Depuis cette vue, il est possible de décaler la date d'une action, ou, bien entendu, de la marquer comme terminée, ce qui a pour effet de déclencher la ou les actions suivantes de l'installation.
+En cliquant sur la roue, vous accéderez à une vue d'ensemble de l'installation, de ses phases et de ses actions. Les actions qui n'ont pas encore de date indiquée sont celles qui ne sont pas encore disponibles. Depuis cette vue, il est possible de décaler la date d'une action, ou, bien entendu, de la marquer comme effectuée (en cliquant sur la baguette magique), ce qui a pour effet de déclencher la ou les actions suivantes de l'installation.
 
 ![Installations types : choisir une installation type](http://assets.bluerocktel.net/images/process-fr-installation-globale.png)
 
@@ -34,7 +34,7 @@ Mais également, chaque collaborateur trouvera ce qu'il a à faire par rapport �
 
 ![Installations types : choisir une installation type](http://assets.bluerocktel.net/images/process-fr-action-a-faire.png)
 
-Enfin, une vue globale sur l'ensemble des installations en cours est plutôt destinée au manager, elle lui permet d'entrevoir de façon synthétique tout ce qui est en cours et le niveau d'avancement. Pour chaque process en cours, il peut facilement voir quelle est la prochaine action et qui en est le responsable :
+Enfin, une vue globale sur l'ensemble des installations en cours est plutôt **destinée au manager**, elle lui permet d'**entrevoir de façon synthétique tout ce qui est en cours et le niveau d'avancement**. Pour chaque process en cours, il peut facilement voir quelle est la prochaine action et qui en est le responsable :
 
 ![Installations types : la vue pour le manager](http://assets.bluerocktel.net/images/process-fr-vue-manager.png)
 
