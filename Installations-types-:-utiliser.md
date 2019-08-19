@@ -20,13 +20,18 @@ Pour respecter la chronologie entre les actions, certaines d'entre elles sont "d
 
 BlueRockTEL vous donne plusieurs façons d'accéder à une installation et à ses actions...
 
-Si une installation en cours est attachée au dossier-client, une roue crantée apparaît en regard de celui-ci :+1: 
+Dès lors qu'une installation en cours est attachée au dossier-client, une roue crantée apparaît en regard de celui-ci :
 
 ![Installations types : choisir une installation type](http://assets.bluerocktel.net/images/process-fr-dossier-avec-installation.png)
 
 En cliquant sur la roue, vous accéderez à une vue d'ensemble de l'installation, de ses phases et de ses actions. Les actions qui n'ont pas encore de date indiquée sont celles qui ne sont pas encore disponibles. Depuis cette vue, il est possible de décaler la date d'une action, ou, bien entendu, de la marquer comme terminée, ce qui a pour effet de déclencher la ou les actions suivantes de l'installation.
 
 ![Installations types : choisir une installation type](http://assets.bluerocktel.net/images/process-fr-installation-globale.png)
+
+Mais également, chaque collaborateur trouvera ce qu'il a à faire par rapport à cette installation dans la liste de ses actions, accessible depuis le menu correspondant. Ici, seules les actions déjà disponibles apparaissent.
+
+![Installations types : choisir une installation type](http://assets.bluerocktel.net/images/process-fr-action-a-faire.png)
+
 
 
 
