@@ -12,7 +12,7 @@ Ci-après, voici l'exemple d'une installation de téléphonie 3CX avec portabili
 
 Vous pouvez utiliser soit une installation type fournie par défaut dans votre instance, soit une installation type que vous avez vous-même configurée au préalable. **BlueRockTEL vous permet de créer autant d'installations types que nécessaire**. Le fait de pouvoir, en un clic, dupliquer une installation vous permet en outre de créer facilement différentes variantes pour répondre précisément à vos différents besoins.
 
-À la plupart des installations types sont attachés [des **emails types**](https://github.com/bluerocktel/docs-fr-bluerocktel-billing.bluerocktel.com/wiki/Emails-types), là encore entièrement personnalisables : des emails sont ainsi automatiquement envoyés au moment de la validation d'une action, par exemple la confirmation d'une date de portabilité.
+À la plupart des installations types sont attachés [des **emails types**](https://github.com/bluerocktel/docs-fr-bluerocktel-billing.bluerocktel.com/wiki/Emails-types), là encore [entièrement personnalisables](https://github.com/bluerocktel/docs-fr-bluerocktel-billing.bluerocktel.com/wiki/Emails-types) : des emails sont ainsi automatiquement envoyés au moment de la validation d'une action, par exemple la confirmation d'une date de portabilité.
 
 ## Que se passe-t-il lors de l'appel d'une installation type ?
 
