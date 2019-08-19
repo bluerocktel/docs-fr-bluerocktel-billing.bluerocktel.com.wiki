@@ -6,6 +6,8 @@ Mais le dossier est également **le support du process d'installation chez le cl
 
 Lors d'une utilisation optimale de BlueRockTEL, c'est donc au moment de passer le dossier en production (quand le client donne son bon pour accord) qu'on appelle l'installation type correspondant à ce qui vient d'être vendu et va être installé chez le client.
 
+![Installations types : choisir une installation type](http://assets.bluerocktel.net/images/process-fr-choix-process.png)
+
 Vous pouvez utiliser soit une installation type fournie par défaut dans votre instance, soit une installation type que vous avez vous-même configurée au préalable. **BlueRockTEL vous permet de créer autant d'installations types que nécessaire**. Le fait de pouvoir, en un clic, dupliquer une installation vous permet en outre de créer facilement différentes variantes pour répondre précisément à vos différents besoins.
 
 À la plupart des installations types sont attachés des **emails types**, là encore entièrement personnalisables : des emails sont ainsi automatiquement envoyés au moment de la validation d'une action, par exemple la confirmation d'une date de portabilité.
@@ -15,6 +17,8 @@ Vous pouvez utiliser soit une installation type fournie par défaut dans votre i
 Lorsqu'on appelle une installation type, toutes les actions qu'elle contient sont créées au niveau du dossier client, et ce pour les acteurs concernés. Par exemple, une action attribuée au commercial au niveau de l'installation type sera attribuée au commercial du dossier ; de même pour l'ADV ou le technicien. 
 
 Pour respecter la chronologie entre les actions, certaines d'entre elles sont "déclenchées" par une autre action, ou par une phase de l'installation type : ceci permet également d'éviter que vos collaborateurs se retrouvent avec une liste d'actions interminable ; au contraire, l'action n'est "disponible" dans sa liste d'action qu'au moment opportun.
+
+
 
 
 
