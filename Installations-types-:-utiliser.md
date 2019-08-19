@@ -4,7 +4,9 @@ Pour mémoire, avant de constituer le support de la facturation ponctuelle et r�
 
 Mais le dossier est également **le support du process d'installation chez le client**, qui contient **toutes les étapes** à mener à bien avant de passer le client en facturation, avec **leurs acteurs respectifs** et **leur chronologie**. Ceci bien utilisé, c'est la garantie de **ne rien oublier lors de l'installation**, de **fluidifier les process** au sein de votre entreprise et d'**augmenter la satisfaction du client**.
 
-Lors d'une utilisation optimale de BlueRockTEL, c'est donc au moment de passer le dossier en production (quand le client donne son bon pour accord) qu'on appelle l'installation type correspondant à ce qui vient d'être vendu et va être installé chez le client.
+Lors d'une utilisation optimale de BlueRockTEL, c'est donc au moment de passer le dossier en production (quand le client donne son bon pour accord) qu'on appelle l'installation type correspondant à ce qui vient d'être vendu, et doit être installé chez le client.
+
+Ci-après, voici l'exemple d'une installation de téléphonie 3CX avec portabilité et installation sur site :
 
 ![Installations types : choisir une installation type](http://assets.bluerocktel.net/images/process-fr-choix-process.png)
 
